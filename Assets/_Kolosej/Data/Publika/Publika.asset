@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cbb35b468483a941bd9e1dfc6f7a9ad, type: 3}
+  m_Name: Publika
+  m_EditorClassIdentifier: Kolosej::Kolosej.Data.CrowdConfig
+  startValue: 30
+  maxValue: 100
+  hitGain: 2
+  varietyGain: 3
+  killGain: 4
+  streakBonusPerHit: 0.1
+  streakBonusMax: 1
+  damageTakenLoss: 8
+  idleDelay: 3
+  idleDecayPerSecond: 4
+  waveEndPull: 0.5
+  levels:
+  - name: Nezadovoljna
+    minValue: 0
+    gloryMultiplier: 0.5
+    moodIcon: {fileID: 777511528194941456, guid: 55d8981db7aa4dc49b605cacd0d50dfd, type: 3}
+    dropTable: {fileID: 11400000, guid: 80c89834320224440a174dbcd8104680, type: 2}
+    enterTrigger: 2
+    enterCooldown: 5
+    periodicInterval: 5
+  - name: "Ravnodu\u0161na"
+    minValue: 20
+    gloryMultiplier: 1
+    moodIcon: {fileID: -6364588864213148620, guid: 55d8981db7aa4dc49b605cacd0d50dfd, type: 3}
+    dropTable: {fileID: 0}
+    enterTrigger: 0
+    enterCooldown: 0
+    periodicInterval: 0
+  - name: Zainteresirana
+    minValue: 40
+    gloryMultiplier: 1.5
+    moodIcon: {fileID: 1302143471804307694, guid: 55d8981db7aa4dc49b605cacd0d50dfd, type: 3}
+    dropTable: {fileID: 11400000, guid: 01a056f8039e7b14d86cd3569e27bd22, type: 2}
+    enterTrigger: 1
+    enterCooldown: 10
+    periodicInterval: 0
+  - name: "Odu\u0161evljena"
+    minValue: 60
+    gloryMultiplier: 2
+    moodIcon: {fileID: -476619067871255302, guid: 55d8981db7aa4dc49b605cacd0d50dfd, type: 3}
+    dropTable: {fileID: 11400000, guid: 306ce5d4258df8d4095a22ddab380d14, type: 2}
+    enterTrigger: 1
+    enterCooldown: 10
+    periodicInterval: 0
+  - name: Pomahnitala
+    minValue: 80
+    gloryMultiplier: 3
+    moodIcon: {fileID: -3421167602255348429, guid: 55d8981db7aa4dc49b605cacd0d50dfd, type: 3}
+    dropTable: {fileID: 11400000, guid: d39cfc0fe18613b4ea457a078db475c6, type: 2}
+    enterTrigger: 1
+    enterCooldown: 10
+    periodicInterval: 6
+  usefulDropRadius: 6
+  usefulMarkerTime: 1
+  hazardMarkerTime: 1.2
+  pickupLifetime: 12
+  pickupBlinkTime: 2
+  throwArcHeight: 6

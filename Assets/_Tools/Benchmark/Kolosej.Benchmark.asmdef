@@ -1,0 +1,14 @@
+{
+    "name": "Kolosej.Benchmark",
+    "rootNamespace": "Kolosej.Benchmark",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

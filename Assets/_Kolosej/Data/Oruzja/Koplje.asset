@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f1bd02cbe52c0b4f9a2068484f90b6f, type: 3}
+  m_Name: Koplje
+  m_EditorClassIdentifier: Kolosej::Kolosej.Data.WeaponDefinition
+  displayName: Koplje
+  icon: {fileID: 6604196076569858511, guid: 55d8981db7aa4dc49b605cacd0d50dfd, type: 3}
+  behaviour: 1
+  damage: 40
+  durability: 5
+  usesArrows: 0
+  swing:
+    arcDegrees: 100
+    reach: 2
+    windup: 0.15
+    active: 0.1
+    recovery: 0.25
+  projectile:
+    speed: 20
+    pierce: -1
+    count: 1
+    spreadDegrees: 0
+    maxDistance: 30
+    attackDuration: 0.5
+    prefab: {fileID: 3136327070721583788, guid: 09d437b157d898d4796e9511009cfbab, type: 3}
+  heldModel: {fileID: 3667358265781255219, guid: c7d20479eca9181439cea0cfdb6cca62, type: 3}
+  attackSounds: []

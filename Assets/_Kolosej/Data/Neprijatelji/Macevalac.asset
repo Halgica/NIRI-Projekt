@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 620afac8193bca541bcbb7912d860bdc, type: 3}
+  m_Name: Macevalac
+  m_EditorClassIdentifier: Kolosej::Kolosej.Data.EnemyDefinition
+  id: Macevalac
+  displayName: "Ma\u010Devalac"
+  behaviour: 0
+  prefabs:
+  - {fileID: 4077898007708555719, guid: 6022b36e3bbda894492d1c670b405eb6, type: 3}
+  - {fileID: 2915756903384098434, guid: 75be1dac0b48a6148908526d7c00af80, type: 3}
+  - {fileID: 81457069968136220, guid: ac20cbbe5f77b6648a4c7cded4fd82be, type: 3}
+  - {fileID: 8768023893130372774, guid: 6d53be78857930c42a0755bcaad1c1ce, type: 3}
+  - {fileID: 8588059847931117986, guid: e70269ee3968f814a990a7d330c34b00, type: 3}
+  - {fileID: 498739448201298092, guid: 503301f72f45138429b88510e71884dd, type: 3}
+  maxHealth: 40
+  damage: 10
+  moveSpeed: 3.5
+  attackRange: 1.5
+  retreatRange: 0
+  attackWindup: 0.5
+  attackRecovery: 0.5
+  attackCooldown: 1
+  projectileSpeed: 14
+  projectilePrefab: {fileID: 0}
+  hitStun: 0.25
+  corpseTime: 2
+  gloryReward: 10

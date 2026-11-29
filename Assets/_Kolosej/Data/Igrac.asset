@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96a93d3d29e28d94b89be4d2d66f3ecf, type: 3}
+  m_Name: Igrac
+  m_EditorClassIdentifier: Kolosej::Kolosej.Data.PlayerConfig
+  maxHealth: 100
+  hitInvulnerability: 0.5
+  moveSpeed: 5
+  turnSpeed: 1080
+  dodgeDuration: 0.3
+  dodgeSpeed: 14
+  dodgeCooldown: 1.2
+  startArrows: 15
+  arrowCapacity: 20
+  baseMelee: {fileID: 11400000, guid: f769d06a5c6c35f4dabf4b9a85d48d73, type: 2}
+  baseRanged: {fileID: 11400000, guid: f6b8892d0d8a5fb46bbb62f5e1cb224b, type: 2}
+  pickupRadius: 1.6
