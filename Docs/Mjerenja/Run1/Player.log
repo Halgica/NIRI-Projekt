@@ -1,0 +1,204 @@
+Mono path[0] = 'D:/Projects/NIRI-Projekt/Builds/ProjektniZadatakKolosej_Data/Managed'
+Mono config path = 'D:/Projects/NIRI-Projekt/Builds/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.3.24f1 (4e7b9b5b6244)
+[Subsystems] Discovering subsystems at path D:/Projects/NIRI-Projekt/Builds/ProjektniZadatakKolosej_Data/UnitySubsystems
+[D3D12 Device Filter] Vendor Name: ATI
+[D3D12 Device Filter] Device Name: AMD Radeon RX 7800 XT
+[D3D12 Device Filter] Driver Version: 32.0.32029.2010
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 16176 MB
+[D3D12 Device Filter] Processor Count: 20
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        AMD Radeon RX 7800 XT (ID=0x747e)
+    Vendor:          ATI
+    VRAM:            16176 MB
+    App VRAM Budget: 15408 MB
+    Driver:          32.0.32029.2010
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.090 seconds
+- Finished resetting the current domain, in  0.001 seconds
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initializing input.
+Using Windows.Gaming.Input
+UnloadTime: 0.381700 ms
+[Benchmark] Početak: Frames, 1920x1080, 13th Gen Intel(R) Core(TM) i5-13600KF, AMD Radeon RX 7800 XT, 32581 MB
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 3.603200 ms
+Unloading 10 unused Assets to reduce memory usage. Loaded Objects now: 11563.
+Total: 1.235500 ms (FindLiveObjects: 0.209600 ms CreateObjectMapping: 0.082600 ms MarkObjects: 0.910100 ms  DeleteObjects: 0.033100 ms)
+
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SW
+[Benchmark] Strijelac ne postoji; umjesto njega stvara se Mačevalac.
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NW
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <9eb5f512edf84b29b73cbc699a604447>:0 
+  at UnityEngine.Component.get_gameObject () [0x00006] in <9eb5f512edf84b29b73cbc699a604447>:0 
+  at Kolosej.UI.MainMenuController.Start () [0x000a6] in <1d1cea88a61e42a29a1a3949faa0d692>:0 
+  at System.Runtime.CompilerServices.AsyncMethodBuilderCore+<>c.<ThrowAsync>b__7_0 (System.Object state) [0x00000] in <d49d4cb128564ee1b54a84338c98d353>:0 
+  at UnityEngine.UnitySynchronizationContext+WorkRequest.Invoke () [0x00002] in <9eb5f512edf84b29b73cbc699a604447>:0 
+  at UnityEngine.UnitySynchronizationContext.Exec () [0x0005d] in <9eb5f512edf84b29b73cbc699a604447>:0 
+  at UnityEngine.UnitySynchronizationContext.ExecuteTasks () [0x00014] in <9eb5f512edf84b29b73cbc699a604447>:0 
+
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_SE
+Spawn Mačevalac na vratima Gate_NW
+Spawn Mačevalac na vratima Gate_SW
+Spawn Mačevalac na vratima Gate_NE
+Spawn Mačevalac na vratima Gate_SE
+[Benchmark] Frameovi: 17996, medijan 3.14 ms, p95 4.43 ms, p99 5.04 ms, max 24.43 ms, prosjek 299.91 FPS, najviše neprijatelja 30, najviše projektila 1. CSV: C:/Users/janha/AppData/LocalLow/DefaultCompany/ProjektniZadatakKolosej\benchmark_frames_20261129_200912.csv
+[Benchmark] Kraj.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[d3d12] Unreleased evictable resource 00000246EE2187D0 (size 8912896 B, lastUsedFence 35699)
